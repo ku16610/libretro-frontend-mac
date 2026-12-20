@@ -1,6 +1,6 @@
 # LibretroFrontend for Mac
 
-A native macOS front end for [libretro](https://www.libretro.com/) emulator cores. One app, your whole game library: it manages the cores, organises your ROMs into a browsable library with box art, and runs the games.
+A native macOS front end for [libretro](https://www.libretro.com/) emulator cores, covering 142 systems through 232 cores. One app, your whole game library: it manages the cores, organises your ROMs into a browsable library with box art, and runs the games.
 
 **Apple Silicon (arm64) · macOS 14 or newer**
 
@@ -63,13 +63,16 @@ You only have to do this once. After the first successful launch macOS remembers
 
 ## What else it does
 
+- **Core downloads** — install cores from the libretro buildbot in the Core Library. If a core has no build for this Mac yet, the app explains which platforms do have one (Windows, Linux, or the other Mac architecture), and a core's details list every platform it is available for.
 - **Per-game settings** — machine model, RAM, CPU and storage options for systems that expose them, saved per game rather than globally.
 - **Multi-disk sets** — numbered disks dropped together are grouped into a single entry. For Amiga sets you can see which disk goes in which drive and fix the order if a dump has it wrong.
 - **Save states, screenshots and rewind** — multiple state slots, a screenshot on close, and automatic save/restore when you quit mid-game.
 - **TAS recording** — record a session's input from the right-click menu and replay it back later from the same point the game boots.
+- **Cheats** — find and download libretro cheat codes, switch them on per game from Game Settings, or toggle them live from the in-game Cheats menu.
+- **Favourites** — collect games into custom favourite lists in the sidebar.
 - **Shader filters** — scanline and CRT-style looks, per game.
 - **Scraping** — DAT-based title and artwork lookup for arcade sets.
-- **Shader and core options** exposed per game, so a setting that should only apply to one title doesn't apply to all of them.
+- **Shader and core options** exposed per game, so a setting that should only apply to one title doesn't apply to all of them — including Snes9x's "Reduce Slowdown" hack for a single SNES game.
 
 ---
 
