@@ -63,6 +63,7 @@ You only have to do this once. After the first successful launch macOS remembers
 
 ## What else it does
 
+- **In-app updates** — on launch the app checks this repository's [latest release](https://github.com/ku16610/libretro-frontend-mac/releases/latest) and, when a newer version exists, offers to install it in place. It verifies the download's SHA-256 and code signature before swapping the app and reopening it; **Check for Updates…** is also in the app menu, and the launch check can be turned off in Core Settings. In-place updates work when the app lives in a writable folder such as **Applications**.
 - **Core downloads** — install cores from the libretro buildbot in the Core Library. If a core has no build for this Mac yet, the app explains which platforms do have one (Windows, Linux, or the other Mac architecture), and a core's details list every platform it is available for.
 - **Per-game settings** — machine model, RAM, CPU and storage options for systems that expose them, saved per game rather than globally.
 - **Multi-disk sets** — numbered disks dropped together are grouped into a single entry. For Amiga sets you can see which disk goes in which drive and fix the order if a dump has it wrong.
